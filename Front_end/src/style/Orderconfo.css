@@ -1,0 +1,55 @@
+.orderconf-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 90vh;
+  background: #f9f7fb;
+  padding: 20px;
+  text-align: center;
+  font-family: "Segoe UI", sans-serif;
+}
+
+
+
+.orderconf-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #4d2791;
+  margin-bottom: 12px;
+}
+
+.orderconf-message {
+  font-size: 17px;
+  color: #444;
+  max-width: 500px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.orderconf-message .brand {
+  font-weight: 700;
+  color: #7a45d1;
+}
+
+.orderconf-btn {
+  display: inline-block;
+  text-decoration: none;
+  padding: 12px 28px;
+  font-size: 16px;
+  font-weight: 600;
+  background: linear-gradient(135deg, #4d2791, #7a45d1);
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.35s ease;
+  margin: 6px;
+}
+
+.orderconf-btn:hover {
+  background: linear-gradient(135deg, #7a45d1, #4d2791);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(77, 39, 145, 0.35);
+}
+

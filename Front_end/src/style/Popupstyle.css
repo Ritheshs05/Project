@@ -1,0 +1,145 @@
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0,0,0,0.25);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.popup-container {
+  background: #fff;
+  border-radius: 16px;
+  width: 420px;
+  max-width: 94vw;
+  max-height: 88vh;
+  box-shadow: 0 8px 32px rgba(44,8,112,0.24);
+  padding: 32px 26px 28px 26px;
+  overflow-y: auto;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  animation: popup-in 0.28s cubic-bezier(.61,-0.12,.41,1.19);
+}
+
+@keyframes popup-in {
+  from { transform: scale(0.92); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.close-btn {
+  position: absolute;
+  top: 14px;
+  right: 18px;
+  background: none;
+  border: none;
+  font-size: 26px;
+  color: #5c2d91;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+.close-btn:hover { color: #b10359; }
+
+h2 {
+  margin-top: 0;
+  margin-bottom: 18px;
+  text-align: center;
+  color: #5c2d91;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  margin: 18px 0;
+  border-bottom: 1px solid #ececec;
+  padding-bottom: 10px;
+}
+
+.cart-item img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  margin-right: 15px;
+}
+
+.cart-details {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.product-name {
+  font-weight: bold;
+  color: #5c2d91;
+}
+
+.quantity-controls {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.quantity-btn {
+  background: #5c2d91;
+  color: white;
+  border: none;
+  padding: 5px 11px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+.remove-btn {
+  background: #c91a1a;
+  color: white;
+  border: none;
+  padding: 5px 13px;
+  cursor: pointer;
+  border-radius: 5px;
+  margin-left: 10px;
+}
+
+.cart-total {
+  margin-top: 20px;
+  font-weight: bold;
+  font-size: 21px;
+  text-align: right;
+  color: #5c2d91;
+}
+
+
+.confirm-btn {
+  display: block;
+  margin: 22px auto 0;
+  padding: 12px 28px;
+  background: #5c2d91; /* starting color */
+  color: white;
+  text-align: center;
+  font-weight: bold;
+  border-radius: 8px;
+  text-decoration: none;
+  transition:  0.6s ease, transform 0.3s ease;
+}
+
+.confirm-btn:hover {
+  background: linear-gradient(135deg, #4d2791, #7a45d1);
+  transform: translateY(-2px);
+}
+@media (max-width: 500px) {
+  .popup-container {
+    width: 96vw;
+    padding: 18px 6px 22px 6px;
+  }
+  .cart-item img { width: 45px; height: 45px; }
+}
+
+
+
+
+
+
